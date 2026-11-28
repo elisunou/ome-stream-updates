@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-11-28T13:38:06Z",
+  "publishedAt": "2026-11-28T23:40:24Z",
   "managedAddons": [
     {
       "id": "com.linvo.cinemeta",
@@ -151,6 +151,15 @@
       ],
       "title": "OME Stream 1.5.118 disponibil",
       "detail": "TV Live: Surse și Program în același panou, progres EPG roșu. Pe TV, Antena Live și RDSLive folosesc User-Agent-ul implicit. APK-uri: https://github.com/elisunou/ome-stream-updates/releases/tag/v1.5.118 ."
+    },
+    {
+      "id": "ome-1-5-119-tv-v176-update",
+      "active": true,
+      "channels": [
+        "tv"
+      ],
+      "title": "OME Stream TV 1.5.119 disponibil",
+      "detail": "Actualizare doar pentru Android TV. Alege APK-ul potrivit arhitecturii."
     }
   ],
   "updateHistory": [
@@ -1230,21 +1239,18 @@
     ]
   },
   "tv": {
-    "versionCode": 174,
-    "versionName": "1.5.118",
-    "title": "TV Live: Surse și Program",
+    "versionCode": 176,
+    "versionName": "1.5.119",
+    "title": "OME Stream TV 1.5.119",
     "apks": {
-      "arm64-v8a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.118/Ome-Stream-TV-v1.5.118-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.118/Ome-Stream-TV-v1.5.118-armeabi-v7a.apk",
-      "x86": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.118/Ome-Stream-TV-v1.5.118-x86.apk",
-      "x86_64": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.118/Ome-Stream-TV-v1.5.118-x86_64.apk"
+      "arm64-v8a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.119/Ome-Stream-TV-v1.5.119-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.119/Ome-Stream-TV-v1.5.119-armeabi-v7a.apk",
+      "x86": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.119/Ome-Stream-TV-v1.5.119-x86.apk",
+      "x86_64": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.119/Ome-Stream-TV-v1.5.119-x86_64.apk"
     },
     "required": false,
     "changes": [
-      "Panou compact în dreapta, cu taburile Surse și Program.",
-      "Emisiunea curentă, bara roșie de progres și ce urmează, când postul are date EPG.",
-      "Proporțiile imaginii sunt păstrate, fără Fit / Umple în Live TV.",
-      "Antena Live și RDSLive folosesc User-Agent-ul implicit al WebView-ului pe Android TV."
+      "Surse unificate în meniul TV Live."
     ]
   }
 }
