@@ -1,0 +1,2457 @@
+{
+  "versiune": 1,
+  "actualizat": "2026-11-28",
+  "descriere": "Unificarea canalelor Live TV OmeStream intre furnizori. Un grup = acelasi post, cu toti furnizorii lui. Aplicatia citeste acest fisier si afiseaza TOATE sursele unui post in panoul de Surse, indiferent din ce catalog a fost deschis.",
+  "legenda_stare": {
+    "auto": "potrivire automata pe nume normalizat (rds<->tvzone), 1:1, sigura",
+    "de_verificat_ambiguu": "mai multi candidati tvzone cu acelasi nume; pune in 'membri' id-ul corect din 'tvzone_candidati' si schimba stare in 'manual'",
+    "manual": "grup adaugat sau corectat de om"
+  },
+  "camp_explicatii": {
+    "nume": "numele afisat al postului",
+    "membri": "lista de id-uri de furnizor care sunt ACELASI post: 'rds:<slug>', 'tvzone:<slug>' etc.",
+    "iptvorg_nume": "numele canalului la IPTV-org daca stii; gol = necompletat",
+    "stare": "vezi legenda_stare",
+    "antena_page": "URL COMPLET al paginii pe antena1.live, in forma 'https://antena1.live/antena-1-live/' (Antena 1) sau 'https://antena1.live/live-tv/<slug>/' (restul). Gol = fara sursa Antena. NU pune slug simplu si NU pune /<slug>/ fara /live-tv/.",
+    "_antena_candidat": "sugestie de pagina Antena (nume apropiat, de confirmat); muta valoarea in antena_page daca e corecta, apoi sterge acest camp"
+  },
+  "grupuri": [
+    {
+      "nume": "Acasă Gold",
+      "membri": [
+        "rds:tv-acasa-gold",
+        "tvzone:acasagold",
+        "antena:acasa-gold"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-acasa-gold/",
+      "_tvzone_page": "https://www.tvzonehd.com/acasa-gold/",
+      "antena_page": "https://antena1.live/live-tv/acasa-gold/"
+    },
+    {
+      "nume": "Acasă TV",
+      "membri": [
+        "rds:tv-acasa-tv-hd",
+        "tvzone:acasatv",
+        "antena:acasa-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-acasa-tv-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/acasa-tv/",
+      "antena_page": "https://antena1.live/live-tv/acasa-tv/"
+    },
+    {
+      "nume": "Agro TV",
+      "membri": [
+        "rds:tv-agro-tv",
+        "tvzone:argotv",
+        "antena:agro-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-agro-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/argotv/",
+      "antena_page": "https://antena1.live/live-tv/agro-tv/"
+    },
+    {
+      "nume": "Aleph News",
+      "membri": [
+        "rds:tv-aleph",
+        "tvzone:alephnews",
+        "antena:aleph-news"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-aleph/",
+      "_tvzone_page": "https://www.tvzonehd.com/alephnews/",
+      "antena_page": "https://antena1.live/live-tv/aleph-news/"
+    },
+    {
+      "nume": "AMC",
+      "membri": [
+        "rds:tv-amc",
+        "tvzone:amc",
+        "antena:amc"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-amc/",
+      "_tvzone_page": "https://www.tvzonehd.com/amc/",
+      "antena_page": "https://antena1.live/live-tv/amc/"
+    },
+    {
+      "nume": "Antena 1",
+      "membri": [
+        "rds:antena1-hd-ro",
+        "tvzone:antena1",
+        "antena:antena-1-live"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/antena1-hd-ro/",
+      "_tvzone_page": "https://www.tvzonehd.com/antena-1/",
+      "antena_page": "https://antena1.live/antena-1-live/"
+    },
+    {
+      "nume": "Antena 3 CNN",
+      "membri": [
+        "rds:antena-3-hd-ro",
+        "tvzone:antena3",
+        "antena:antena-3-cnn"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/antena-3-hd-ro/",
+      "_tvzone_page": "https://www.tvzonehd.com/antena-3-cnn/",
+      "antena_page": "https://antena1.live/live-tv/antena-3-cnn/"
+    },
+    {
+      "nume": "Antena Stars",
+      "membri": [
+        "rds:tv-antena-stars",
+        "tvzone:antenastars",
+        "antena:antena-stars"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-antena-stars/",
+      "_tvzone_page": "https://www.tvzonehd.com/antena-stars/",
+      "antena_page": "https://antena1.live/live-tv/antena-stars/"
+    },
+    {
+      "nume": "Atomic TV",
+      "membri": [
+        "rds:tv-atomic",
+        "tvzone:atomic",
+        "antena:atomic"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-atomic/",
+      "_tvzone_page": "https://www.tvzonehd.com/atomic/",
+      "antena_page": "https://antena1.live/live-tv/atomic/"
+    },
+    {
+      "nume": "AXN",
+      "membri": [
+        "rds:tv-axn",
+        "tvzone:axn",
+        "antena:axn"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-axn/",
+      "_tvzone_page": "https://www.tvzonehd.com/axn-hd/",
+      "antena_page": "https://antena1.live/live-tv/axn/"
+    },
+    {
+      "nume": "AXN Black",
+      "membri": [
+        "rds:tv-axn-black",
+        "tvzone:axnblack",
+        "antena:axn-black"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-axn-black/",
+      "_tvzone_page": "https://www.tvzonehd.com/axn-black/",
+      "antena_page": "https://antena1.live/live-tv/axn-black/"
+    },
+    {
+      "nume": "AXN Spin",
+      "membri": [
+        "rds:tv-axn-spin",
+        "tvzone:axnspin",
+        "antena:axn-spin"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-axn-spin/",
+      "_tvzone_page": "https://www.tvzonehd.com/axn-spin/",
+      "antena_page": "https://antena1.live/live-tv/axn-spin/"
+    },
+    {
+      "nume": "AXN White",
+      "membri": [
+        "rds:tv-axn-white",
+        "tvzone:axnwhite",
+        "antena:axn-white"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-axn-white/",
+      "_tvzone_page": "https://www.tvzonehd.com/axn-white/",
+      "antena_page": "https://antena1.live/live-tv/axn-white/"
+    },
+    {
+      "nume": "B1 TV",
+      "membri": [
+        "rds:tv-b1tv",
+        "tvzone:b1tv",
+        "antena:b1tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-b1tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/b1/",
+      "antena_page": "https://antena1.live/live-tv/b1tv/"
+    },
+    {
+      "nume": "BBC Earth",
+      "membri": [
+        "rds:tv-bbc-earth",
+        "tvzone:bbcearth",
+        "antena:bbc-earth"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-bbc-earth/",
+      "_tvzone_page": "https://www.tvzonehd.com/bbc-earth/",
+      "antena_page": "https://antena1.live/live-tv/bbc-earth/"
+    },
+    {
+      "nume": "BBC First",
+      "membri": [
+        "rds:tv-bbc-first-hd",
+        "tvzone:bbcfirst",
+        "antena:bbc-first"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-bbc-first-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/bbc-first/",
+      "antena_page": "https://antena1.live/live-tv/bbc-first/"
+    },
+    {
+      "nume": "Beauty ON",
+      "membri": [
+        "rds:beauty-on",
+        "tvzone:beautyon",
+        "antena:beauty-on"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/beauty-on/",
+      "_tvzone_page": "https://www.tvzonehd.com/beautyon/",
+      "antena_page": "https://antena1.live/live-tv/beauty-on/"
+    },
+    {
+      "nume": "Cartoon Network",
+      "membri": [
+        "rds:tv-cartoon-network",
+        "tvzone:cartoonnetwork",
+        "antena:cartoon-network"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-cartoon-network/",
+      "_tvzone_page": "https://www.tvzonehd.com/cartoon-network/",
+      "antena_page": "https://antena1.live/live-tv/cartoon-network/"
+    },
+    {
+      "nume": "Cartoonito",
+      "membri": [
+        "rds:tv-boomerang",
+        "tvzone:cartoonito",
+        "antena:cartoonito"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-boomerang/",
+      "_tvzone_page": "https://www.tvzonehd.com/cartoonito/",
+      "antena_page": "https://antena1.live/live-tv/cartoonito/"
+    },
+    {
+      "nume": "Cinemaraton",
+      "membri": [
+        "rds:tv-cinemaraton-hd",
+        "tvzone:cinemaraton",
+        "antena:cinemaraton"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-cinemaraton-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/cinemaraton/",
+      "antena_page": "https://antena1.live/live-tv/cinemaraton/"
+    },
+    {
+      "nume": "Cinemaraton Plus",
+      "membri": [
+        "rds:cinemaraton-plus",
+        "tvzone:cinemaratonplus",
+        "antena:cinemaraton-plus"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/cinemaraton-plus/",
+      "_tvzone_page": "https://www.tvzonehd.com/cinemaraton-plus/",
+      "antena_page": "https://antena1.live/live-tv/cinemaraton-plus/"
+    },
+    {
+      "nume": "Cinemax 2",
+      "membri": [
+        "rds:tv-cinemax-2",
+        "tvzone:cinemax2",
+        "antena:cinemax-2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-cinemax-2/",
+      "_tvzone_page": "https://www.tvzonehd.com/cinemax-2/",
+      "antena_page": "https://antena1.live/live-tv/cinemax-2/"
+    },
+    {
+      "nume": "CineWOW",
+      "membri": [
+        "rds:tv-bollywood-tv",
+        "tvzone:cinewow",
+        "antena:cinewow"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-bollywood-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/cinewow/",
+      "antena_page": "https://antena1.live/live-tv/cinewow/"
+    },
+    {
+      "nume": "Comedy Central",
+      "membri": [
+        "rds:tv-comedy-central",
+        "tvzone:comedycentral",
+        "antena:comedy-central"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-comedy-central/",
+      "_tvzone_page": "https://www.tvzonehd.com/comedy-central/",
+      "antena_page": "https://antena1.live/live-tv/comedy-central/"
+    },
+    {
+      "nume": "Credo TV",
+      "membri": [
+        "rds:tv-credo-tv",
+        "tvzone:credotv",
+        "antena:credo-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-credo-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/credo-tv/",
+      "antena_page": "https://antena1.live/live-tv/credo-tv/"
+    },
+    {
+      "nume": "Da Vinci",
+      "membri": [
+        "rds:tv-davinci",
+        "tvzone:davinci",
+        "antena:davinci"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-davinci/",
+      "_tvzone_page": "https://www.tvzonehd.com/davinci/",
+      "antena_page": "https://antena1.live/live-tv/davinci/"
+    },
+    {
+      "nume": "Digi Animal World",
+      "membri": [
+        "rds:digi-animal-world",
+        "tvzone:digianimalworld",
+        "antena:digi-animal-world"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/digi-animal-world/",
+      "_tvzone_page": "https://www.tvzonehd.com/digi-animal-world/",
+      "antena_page": "https://antena1.live/live-tv/digi-animal-world/"
+    },
+    {
+      "nume": "Digi Life",
+      "membri": [
+        "rds:digi-life-ro1",
+        "tvzone:digilife",
+        "antena:digi-life"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/digi-life-ro1/",
+      "_tvzone_page": "https://www.tvzonehd.com/digilife/",
+      "antena_page": "https://antena1.live/live-tv/digi-life/"
+    },
+    {
+      "nume": "Digi Sport 1",
+      "membri": [
+        "rds:digisport",
+        "tvzone:digisport1",
+        "antena:digi-sport-1"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/digisport/",
+      "_tvzone_page": "https://www.tvzonehd.com/digi-sport-1/",
+      "antena_page": "https://antena1.live/live-tv/digi-sport-1/"
+    },
+    {
+      "nume": "Digi Sport 2",
+      "membri": [
+        "rds:digisport-2-hd-ro4",
+        "tvzone:digisport2",
+        "antena:digi-sport-2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/digisport-2-hd-ro4/",
+      "_tvzone_page": "https://www.tvzonehd.com/digi-sport-2/",
+      "antena_page": "https://antena1.live/live-tv/digi-sport-2/"
+    },
+    {
+      "nume": "Digi Sport 3",
+      "membri": [
+        "rds:digisport3hd-ro",
+        "tvzone:digisport3",
+        "antena:digi-sport-3"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/digisport3hd-ro/",
+      "_tvzone_page": "https://www.tvzonehd.com/digi-sport-3/",
+      "antena_page": "https://antena1.live/live-tv/digi-sport-3/"
+    },
+    {
+      "nume": "Digi Sport 4",
+      "membri": [
+        "rds:digisport-4-hd-ro4",
+        "tvzone:digisport4",
+        "antena:digi-sport-4"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/digisport-4-hd-ro4/",
+      "_tvzone_page": "https://www.tvzonehd.com/digi-sport-4/",
+      "antena_page": "https://antena1.live/live-tv/digi-sport-4/"
+    },
+    {
+      "nume": "Digi World",
+      "membri": [
+        "rds:digi-world",
+        "tvzone:digiworld",
+        "antena:digi-world"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/digi-world/",
+      "_tvzone_page": "https://www.tvzonehd.com/digiworld/",
+      "antena_page": "https://antena1.live/live-tv/digi-world/"
+    },
+    {
+      "nume": "Digi24",
+      "membri": [
+        "rds:digi24-hd",
+        "tvzone:digi24",
+        "antena:digi24"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/digi24-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/digi24/",
+      "antena_page": "https://antena1.live/live-tv/digi24/"
+    },
+    {
+      "nume": "Discovery Channel",
+      "membri": [
+        "rds:tv-discovery-channel",
+        "tvzone:discovery",
+        "antena:discovery-channel"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-discovery-channel/",
+      "_tvzone_page": "https://www.tvzonehd.com/discovery-channel/",
+      "antena_page": "https://antena1.live/live-tv/discovery-channel/"
+    },
+    {
+      "nume": "Disney Channel",
+      "membri": [
+        "rds:tv-disney-channel",
+        "tvzone:disney",
+        "antena:disney-channel"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-disney-channel/",
+      "_tvzone_page": "https://www.tvzonehd.com/disney-channel/",
+      "antena_page": "https://antena1.live/live-tv/disney-channel/"
+    },
+    {
+      "nume": "Disney Junior",
+      "membri": [
+        "rds:tv-disney-junior",
+        "tvzone:disneyjunior",
+        "antena:disney-junior"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-disney-junior/",
+      "_tvzone_page": "https://www.tvzonehd.com/disney-junior/",
+      "antena_page": "https://antena1.live/live-tv/disney-junior/"
+    },
+    {
+      "nume": "Diva",
+      "membri": [
+        "rds:tv-diva",
+        "tvzone:diva",
+        "antena:diva"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-diva/",
+      "_tvzone_page": "https://www.tvzonehd.com/diva/",
+      "antena_page": "https://antena1.live/live-tv/diva/"
+    },
+    {
+      "nume": "Duck TV",
+      "membri": [
+        "rds:tv-duck-tv",
+        "tvzone:ducktv",
+        "antena:duck-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-duck-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/duck-tv/",
+      "antena_page": "https://antena1.live/live-tv/duck-tv/"
+    },
+    {
+      "nume": "E! Entertainment",
+      "membri": [
+        "rds:tv-e-entertainment",
+        "tvzone:entertainment",
+        "antena:e-entertainment"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-e-entertainment/",
+      "_tvzone_page": "https://www.tvzonehd.com/entertainment/",
+      "antena_page": "https://antena1.live/live-tv/e-entertainment/"
+    },
+    {
+      "nume": "Emi TV",
+      "membri": [
+        "rds:emi-tv",
+        "tvzone:emitv",
+        "antena:emi-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/emi-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/emitv/",
+      "antena_page": "https://antena1.live/live-tv/emi-tv/"
+    },
+    {
+      "nume": "Epic Drama",
+      "membri": [
+        "rds:tv-epicdrama",
+        "tvzone:epicdrama",
+        "antena:epicdrama"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-epicdrama/",
+      "_tvzone_page": "https://www.tvzonehd.com/epic-drama/",
+      "antena_page": "https://antena1.live/live-tv/epicdrama/"
+    },
+    {
+      "nume": "Etno TV",
+      "membri": [
+        "rds:tv-etnotv-hd",
+        "tvzone:etnotv",
+        "antena:etnotv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-etnotv-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/etno-tv/",
+      "antena_page": "https://antena1.live/live-tv/etnotv/"
+    },
+    {
+      "nume": "Eurosport 1",
+      "membri": [
+        "rds:eurosport-1-tv",
+        "tvzone:eurosport1",
+        "antena:eurosport-1"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/eurosport-1-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/eurosport-1/",
+      "antena_page": "https://antena1.live/live-tv/eurosport-1/"
+    },
+    {
+      "nume": "Eurosport 2",
+      "membri": [
+        "rds:eurosport-2-hd-tv",
+        "tvzone:eurosport2",
+        "antena:eurosport-2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/eurosport-2-hd-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/eurosport-2/",
+      "antena_page": "https://antena1.live/live-tv/eurosport-2/"
+    },
+    {
+      "nume": "Favorit TV",
+      "membri": [
+        "rds:tv-favorit-tv",
+        "tvzone:favorittv",
+        "antena:tv-favorit"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-favorit-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/favorit-tv/",
+      "antena_page": "https://antena1.live/live-tv/tv-favorit/"
+    },
+    {
+      "nume": "Film Cafe",
+      "membri": [
+        "rds:tv-film-cafe",
+        "tvzone:filmcafe",
+        "antena:film-cafe"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-film-cafe/",
+      "_tvzone_page": "https://www.tvzonehd.com/film-cafe/",
+      "antena_page": "https://antena1.live/live-tv/film-cafe/"
+    },
+    {
+      "nume": "Film Mania",
+      "membri": [
+        "rds:film-mania",
+        "tvzone:filmmania",
+        "antena:film-mania"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/film-mania/",
+      "_tvzone_page": "https://www.tvzonehd.com/film-mania/",
+      "antena_page": "https://antena1.live/live-tv/film-mania/"
+    },
+    {
+      "nume": "Film Now",
+      "membri": [
+        "rds:tv-film-now",
+        "tvzone:filmnow",
+        "antena:film-now"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-film-now/",
+      "_tvzone_page": "https://www.tvzonehd.com/filmnow/",
+      "antena_page": "https://antena1.live/live-tv/film-now/"
+    },
+    {
+      "nume": "Fishing & Hunting",
+      "membri": [
+        "rds:tv-fishing-and-hunting",
+        "tvzone:fishinghunting",
+        "antena:fishing-and-hunting"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-fishing-and-hunting/",
+      "_tvzone_page": "https://www.tvzonehd.com/fishing-hunting/",
+      "antena_page": "https://antena1.live/live-tv/fishing-and-hunting/"
+    },
+    {
+      "nume": "Happy Channel",
+      "membri": [
+        "rds:tv-happy-channel",
+        "tvzone:happychannel",
+        "antena:happy-channel"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-happy-channel/",
+      "_tvzone_page": "https://www.tvzonehd.com/happy/",
+      "antena_page": "https://antena1.live/live-tv/happy-channel/"
+    },
+    {
+      "nume": "HBO 2",
+      "membri": [
+        "rds:tv-hbo-2-hd",
+        "tvzone:hbo2",
+        "antena:hbo-2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-hbo-2-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/hbo-2/",
+      "antena_page": "https://antena1.live/live-tv/hbo-2/"
+    },
+    {
+      "nume": "HBO 3",
+      "membri": [
+        "rds:tv-hbo-3-hd",
+        "tvzone:hbo3",
+        "antena:hbo-3"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-hbo-3-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/hbo-3/",
+      "antena_page": "https://antena1.live/live-tv/hbo-3/"
+    },
+    {
+      "nume": "HGTV",
+      "membri": [
+        "rds:tv-hgtv",
+        "tvzone:hgtv",
+        "antena:hgtv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-hgtv/",
+      "_tvzone_page": "https://www.tvzonehd.com/hgtv/",
+      "antena_page": "https://antena1.live/live-tv/hgtv/"
+    },
+    {
+      "nume": "History Channel",
+      "membri": [
+        "rds:tv-history-channel",
+        "tvzone:historychannel",
+        "antena:history-channel"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-history-channel/",
+      "_tvzone_page": "https://www.tvzonehd.com/history-channel/",
+      "antena_page": "https://antena1.live/live-tv/history-channel/"
+    },
+    {
+      "nume": "JimJam",
+      "membri": [
+        "rds:tv-jim-jam",
+        "tvzone:jimjam",
+        "antena:jim-jam"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-jim-jam/",
+      "_tvzone_page": "https://www.tvzonehd.com/jimjam/",
+      "antena_page": "https://antena1.live/live-tv/jim-jam/"
+    },
+    {
+      "nume": "Job TV",
+      "membri": [
+        "rds:tv-job-tv",
+        "tvzone:jobtv",
+        "antena:job-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-job-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/jobtv/",
+      "antena_page": "https://antena1.live/live-tv/job-tv/"
+    },
+    {
+      "nume": "Kanal D",
+      "membri": [
+        "rds:kanald-romania",
+        "tvzone:kanald",
+        "antena:kanal-d"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/kanald-romania/",
+      "_tvzone_page": "https://www.tvzonehd.com/kanal-d/",
+      "antena_page": "https://antena1.live/live-tv/kanal-d/"
+    },
+    {
+      "nume": "Kanal D2",
+      "membri": [
+        "rds:tv-kanald2",
+        "tvzone:kanald2",
+        "antena:kanal-d2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-kanald2/",
+      "_tvzone_page": "https://www.tvzonehd.com/kanal-d2/",
+      "antena_page": "https://antena1.live/live-tv/kanal-d2/"
+    },
+    {
+      "nume": "Kiss TV",
+      "membri": [
+        "rds:tv-kiss-tv",
+        "tvzone:kisstv",
+        "antena:kiss-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-kiss-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/kiss-tv/",
+      "antena_page": "https://antena1.live/live-tv/kiss-tv/"
+    },
+    {
+      "nume": "Magic TV",
+      "membri": [
+        "rds:tv-magic-tv",
+        "tvzone:magictv",
+        "antena:magic-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-magic-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/magic-tv/",
+      "antena_page": "https://antena1.live/live-tv/magic-tv/"
+    },
+    {
+      "nume": "Metropola TV",
+      "membri": [
+        "rds:tv-metropola-tv",
+        "tvzone:metropolatv",
+        "antena:metropola-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-metropola-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/metropolatv/",
+      "antena_page": "https://antena1.live/live-tv/metropola-tv/"
+    },
+    {
+      "nume": "Mezzo",
+      "membri": [
+        "rds:tv-mezzo-ro",
+        "tvzone:mezzo",
+        "antena:mezzo"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-mezzo-ro/",
+      "_tvzone_page": "https://www.tvzonehd.com/mezzo/",
+      "antena_page": "https://antena1.live/live-tv/mezzo/"
+    },
+    {
+      "nume": "Minimax",
+      "membri": [
+        "rds:tv-minimax",
+        "tvzone:minimax",
+        "antena:minimax"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-minimax/",
+      "_tvzone_page": "https://www.tvzonehd.com/minimax/",
+      "antena_page": "https://antena1.live/live-tv/minimax/"
+    },
+    {
+      "nume": "Music Channel",
+      "membri": [
+        "rds:music-channel",
+        "tvzone:muzicchannel",
+        "antena:music-channel"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/music-channel/",
+      "_tvzone_page": "https://www.tvzonehd.com/muzicchannel/",
+      "antena_page": "https://antena1.live/live-tv/music-channel/"
+    },
+    {
+      "nume": "Nașul TV",
+      "membri": [
+        "rds:tv-nasul-tv-ro",
+        "tvzone:nasultv",
+        "antena:nasul-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-nasul-tv-ro/",
+      "_tvzone_page": "https://www.tvzonehd.com/nasul-tv/",
+      "antena_page": "https://antena1.live/live-tv/nasul-tv/"
+    },
+    {
+      "nume": "Național 24 Plus",
+      "membri": [
+        "rds:tv-national-plus-24",
+        "tvzone:national24",
+        "antena:national-plus-24"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-national-plus-24/",
+      "_tvzone_page": "https://www.tvzonehd.com/national-24-plus/",
+      "antena_page": "https://antena1.live/live-tv/national-plus-24/"
+    },
+    {
+      "nume": "National Geographic",
+      "membri": [
+        "rds:tv-national-geographic",
+        "tvzone:natgeo",
+        "antena:national-geographic"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-national-geographic/",
+      "_tvzone_page": "https://www.tvzonehd.com/national-geographic/",
+      "antena_page": "https://antena1.live/live-tv/national-geographic/"
+    },
+    {
+      "nume": "National Geographic Wild",
+      "membri": [
+        "rds:tv-national-geographic-wild",
+        "tvzone:natgeowild",
+        "antena:national-geographic-wild"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-national-geographic-wild/",
+      "_tvzone_page": "https://www.tvzonehd.com/national-geographic-wild/",
+      "antena_page": "https://antena1.live/live-tv/national-geographic-wild/"
+    },
+    {
+      "nume": "Național TV",
+      "membri": [
+        "rds:tv-national-tv",
+        "tvzone:nationaltv",
+        "antena:national-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-national-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/national-tv/",
+      "antena_page": "https://antena1.live/live-tv/national-tv/"
+    },
+    {
+      "nume": "National TV 2",
+      "membri": [
+        "rds:national-tv-2",
+        "tvzone:nationaltv2",
+        "antena:national-tv-2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/national-tv-2/",
+      "_tvzone_page": "https://www.tvzonehd.com/nationaltv2/",
+      "antena_page": "https://antena1.live/live-tv/national-tv-2/"
+    },
+    {
+      "nume": "Nick Jr.",
+      "membri": [
+        "rds:tv-nick-jr",
+        "tvzone:nickjr",
+        "antena:nick-jr"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-nick-jr/",
+      "_tvzone_page": "https://www.tvzonehd.com/nick-jr/",
+      "antena_page": "https://antena1.live/live-tv/nick-jr/"
+    },
+    {
+      "nume": "Nickelodeon",
+      "membri": [
+        "rds:tv-nickelodeon",
+        "tvzone:nickelodeon",
+        "antena:nickelodeon"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-nickelodeon/",
+      "_tvzone_page": "https://www.tvzonehd.com/nickelodeon/",
+      "antena_page": "https://antena1.live/live-tv/nickelodeon/"
+    },
+    {
+      "nume": "Nicktoons",
+      "membri": [
+        "rds:tv-nick-toons",
+        "tvzone:nicktoons",
+        "antena:nick-toons"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-nick-toons/",
+      "_tvzone_page": "https://www.tvzonehd.com/nicktoons/",
+      "antena_page": "https://antena1.live/live-tv/nick-toons/"
+    },
+    {
+      "nume": "Prima Comedy",
+      "membri": [
+        "rds:tv-prima-comedy",
+        "tvzone:primacomedy",
+        "antena:prima-comedy"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-prima-comedy/",
+      "_tvzone_page": "https://www.tvzonehd.com/prima-comedy/",
+      "antena_page": "https://antena1.live/live-tv/prima-comedy/"
+    },
+    {
+      "nume": "Prima History",
+      "membri": [
+        "rds:prima-history",
+        "tvzone:primahistory",
+        "antena:prima-history"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/prima-history/",
+      "_tvzone_page": "https://www.tvzonehd.com/primahistory/",
+      "antena_page": "https://antena1.live/live-tv/prima-history/"
+    },
+    {
+      "nume": "Prima News",
+      "membri": [
+        "rds:tv-prima-news",
+        "tvzone:primanews",
+        "antena:prima-news"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-prima-news/",
+      "_tvzone_page": "https://www.tvzonehd.com/prima-news/",
+      "antena_page": "https://antena1.live/live-tv/prima-news/"
+    },
+    {
+      "nume": "Prima Sport 1",
+      "membri": [
+        "rds:tv-primasport-1hd",
+        "tvzone:primasport1",
+        "antena:prima-sport-1"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-primasport-1hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/prima-sport-2/",
+      "antena_page": "https://antena1.live/live-tv/prima-sport-1/"
+    },
+    {
+      "nume": "Prima Sport 2",
+      "membri": [
+        "rds:tv-primasport-2-hd",
+        "tvzone:primasport2",
+        "antena:prima-sport-2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-primasport-2-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/prima-sport-1/",
+      "antena_page": "https://antena1.live/live-tv/prima-sport-2/"
+    },
+    {
+      "nume": "Prima Sport 3",
+      "membri": [
+        "rds:tv-primasport-3-hd-ro1",
+        "tvzone:primasport3",
+        "antena:prima-sport-3"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-primasport-3-hd-ro1/",
+      "_tvzone_page": "https://www.tvzonehd.com/prima-sport-3/",
+      "antena_page": "https://antena1.live/live-tv/prima-sport-3/"
+    },
+    {
+      "nume": "Prima TV",
+      "membri": [
+        "rds:tv-prima-tv-hd",
+        "tvzone:primatv",
+        "antena:prima-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-prima-tv-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/prima-tv/",
+      "antena_page": "https://antena1.live/live-tv/prima-tv/"
+    },
+    {
+      "nume": "Pro Arena",
+      "membri": [
+        "rds:tv-pro-arena-hd",
+        "tvzone:proarena",
+        "antena:pro-arena"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-pro-arena-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/pro-arena/",
+      "antena_page": "https://antena1.live/live-tv/pro-arena/"
+    },
+    {
+      "nume": "PRO Cinema",
+      "membri": [
+        "rds:tv-pro-cinema",
+        "tvzone:procinema",
+        "antena:pro-cinema"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-pro-cinema/",
+      "_tvzone_page": "https://www.tvzonehd.com/procinema/",
+      "antena_page": "https://antena1.live/live-tv/pro-cinema/"
+    },
+    {
+      "nume": "Pro TV",
+      "membri": [
+        "rds:romania-protv-hd",
+        "tvzone:protv",
+        "antena:pro-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/romania-protv-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/protv/",
+      "antena_page": "https://antena1.live/live-tv/pro-tv/"
+    },
+    {
+      "nume": "Realitatea Plus",
+      "membri": [
+        "rds:tv-realitatea-tv",
+        "tvzone:realitatea"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-realitatea-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/realitatea-plus/",
+      "antena_page": ""
+    },
+    {
+      "nume": "România TV",
+      "membri": [
+        "rds:tv-romania-tv",
+        "tvzone:romaniatv",
+        "antena:romania-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-romania-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/romania-tv/",
+      "antena_page": "https://antena1.live/live-tv/romania-tv/"
+    },
+    {
+      "nume": "SkyShowTime 1",
+      "membri": [
+        "rds:tv-skyshowtime-hd",
+        "tvzone:skyshowtime1",
+        "antena:skyshowtime-1"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-skyshowtime-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/skyshowtime1/",
+      "antena_page": "https://antena1.live/live-tv/skyshowtime-1/"
+    },
+    {
+      "nume": "SkyShowTime 2",
+      "membri": [
+        "rds:tv-skyshowtime-2-hd",
+        "tvzone:skyshowtime2",
+        "antena:skyshowtime-2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-skyshowtime-2-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/skyshowtime-2/",
+      "antena_page": "https://antena1.live/live-tv/skyshowtime-2/"
+    },
+    {
+      "nume": "Speranța TV",
+      "membri": [
+        "rds:tv-speranta-tv",
+        "tvzone:sperantatv",
+        "antena:speranta-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-speranta-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/speranta-tv/",
+      "antena_page": "https://antena1.live/live-tv/speranta-tv/"
+    },
+    {
+      "nume": "SportExtra",
+      "membri": [
+        "rds:tv-sportextra-hd",
+        "tvzone:sportextra",
+        "antena:sportextra"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-sportextra-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/sport-extra/",
+      "antena_page": "https://antena1.live/live-tv/sportextra/"
+    },
+    {
+      "nume": "Taraf TV",
+      "membri": [
+        "rds:tv-taraf-tv",
+        "tvzone:taraftv",
+        "antena:taraf-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-taraf-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/taraf-tv/",
+      "antena_page": "https://antena1.live/live-tv/taraf-tv/"
+    },
+    {
+      "nume": "Tele 7 ABC",
+      "membri": [
+        "rds:tele-7-abc",
+        "tvzone:tele7abc",
+        "antena:tele-7-abc"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tele-7-abc/",
+      "_tvzone_page": "https://www.tvzonehd.com/tele7abc/",
+      "antena_page": "https://antena1.live/live-tv/tele-7-abc/"
+    },
+    {
+      "nume": "TLC",
+      "membri": [
+        "rds:tv-tlc",
+        "tvzone:tlc",
+        "antena:tlc"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-tlc/",
+      "_tvzone_page": "https://www.tvzonehd.com/tlc/",
+      "antena_page": "https://antena1.live/live-tv/tlc/"
+    },
+    {
+      "nume": "Traditional TV",
+      "membri": [
+        "rds:tv-traditional-tv",
+        "tvzone:traditionaltv",
+        "antena:traditional-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-traditional-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/traditional-tv/",
+      "antena_page": "https://antena1.live/live-tv/traditional-tv/"
+    },
+    {
+      "nume": "Trinitas TV",
+      "membri": [
+        "rds:tv-trinitas-tv",
+        "tvzone:trinitastv",
+        "antena:trinitas-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-trinitas-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/trinitas-tv/",
+      "antena_page": "https://antena1.live/live-tv/trinitas-tv/"
+    },
+    {
+      "nume": "TVR 1",
+      "membri": [
+        "rds:tv-tvr-1-hd",
+        "tvzone:tvr1",
+        "antena:tvr-1"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-tvr-1-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/tvr-1/",
+      "antena_page": "https://antena1.live/live-tv/tvr-1/"
+    },
+    {
+      "nume": "TVR 2",
+      "membri": [
+        "rds:tv-tvr-2-hd",
+        "tvzone:tvr2",
+        "antena:tvr-2"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-tvr-2-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/tvr-2/",
+      "antena_page": "https://antena1.live/live-tv/tvr-2/"
+    },
+    {
+      "nume": "TVR 3",
+      "membri": [
+        "rds:tv-tvr-3",
+        "tvzone:tvr3",
+        "antena:tvr-3"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-tvr-3/",
+      "_tvzone_page": "https://www.tvzonehd.com/tvr-3/",
+      "antena_page": "https://antena1.live/live-tv/tvr-3/"
+    },
+    {
+      "nume": "TVR Cultural",
+      "membri": [
+        "rds:tvr-cultural",
+        "tvzone:tvrcultural",
+        "antena:tvr-cultural"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tvr-cultural/",
+      "_tvzone_page": "https://www.tvzonehd.com/tvr-cultural/",
+      "antena_page": "https://antena1.live/live-tv/tvr-cultural/"
+    },
+    {
+      "nume": "TVR Info",
+      "membri": [
+        "rds:tvr-infoo",
+        "tvzone:tvrinfo",
+        "antena:tvr-info"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tvr-infoo/",
+      "_tvzone_page": "https://www.tvzonehd.com/tvrinfo/",
+      "antena_page": "https://antena1.live/live-tv/tvr-info/"
+    },
+    {
+      "nume": "TVR Sport",
+      "membri": [
+        "rds:tv-tvr-sport",
+        "tvzone:tvrsport",
+        "antena:tvr-sport"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-tvr-sport/",
+      "_tvzone_page": "https://www.tvzonehd.com/tvr-sport/",
+      "antena_page": "https://antena1.live/live-tv/tvr-sport/"
+    },
+    {
+      "nume": "U TV",
+      "membri": [
+        "rds:u-tv",
+        "tvzone:utv",
+        "antena:u-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/u-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/utv/",
+      "antena_page": "https://antena1.live/live-tv/u-tv/"
+    },
+    {
+      "nume": "Viasat Explore",
+      "membri": [
+        "rds:tv-viasat-explore",
+        "tvzone:viasatexplore",
+        "antena:viasat-explore"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-viasat-explore/",
+      "_tvzone_page": "https://www.tvzonehd.com/viasat-explore/",
+      "antena_page": "https://antena1.live/live-tv/viasat-explore/"
+    },
+    {
+      "nume": "Viasat History",
+      "membri": [
+        "rds:tv-viasat-history",
+        "tvzone:viasathistory",
+        "antena:viasat-history"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-viasat-history/",
+      "_tvzone_page": "https://www.tvzonehd.com/viasat-history/",
+      "antena_page": "https://antena1.live/live-tv/viasat-history/"
+    },
+    {
+      "nume": "Viasat Kino",
+      "membri": [
+        "rds:tv-tv-1000",
+        "tvzone:viasatkino",
+        "antena:viasat-kino"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-tv-1000/",
+      "_tvzone_page": "https://www.tvzonehd.com/viasat-kino/",
+      "antena_page": "https://antena1.live/live-tv/viasat-kino/"
+    },
+    {
+      "nume": "Viasat Nature",
+      "membri": [
+        "rds:tv-viasat-nature",
+        "tvzone:viasatnature",
+        "antena:viasat-nature"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-viasat-nature/",
+      "_tvzone_page": "https://www.tvzonehd.com/viasat-nature/",
+      "antena_page": "https://antena1.live/live-tv/viasat-nature/"
+    },
+    {
+      "nume": "Warner TV",
+      "membri": [
+        "rds:tv-warner-tv",
+        "tvzone:warnertv",
+        "antena:warner-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "auto",
+      "_rds_page": "https://rdslive.net/tv-warner-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/warner-tv/",
+      "antena_page": "https://antena1.live/live-tv/warner-tv/"
+    },
+    {
+      "nume": "Balcan Music TV",
+      "membri": [
+        "rds:tv-balcan-music-tv",
+        "tvzone:balcantv",
+        "antena:balcan-music-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-balcan-music-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/balcan-tv/",
+      "antena_page": "https://antena1.live/live-tv/balcan-music-tv/"
+    },
+    {
+      "nume": "Impact TV Dance",
+      "membri": [
+        "rds:tv-impact-tv-dance",
+        "tvzone:impactdance",
+        "antena:impact-tv-dance"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-impact-tv-dance/",
+      "_tvzone_page": "https://www.tvzonehd.com/impact-dance/",
+      "antena_page": "https://antena1.live/live-tv/impact-tv-dance/"
+    },
+    {
+      "nume": "Impact TV Manele",
+      "membri": [
+        "rds:tv-impact-tv-manele",
+        "tvzone:impactmanele",
+        "antena:impact-tv-manele"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-impact-tv-manele/",
+      "_tvzone_page": "https://www.tvzonehd.com/impact-manele/",
+      "antena_page": "https://antena1.live/live-tv/impact-tv-manele/"
+    },
+    {
+      "nume": "Chefi RO",
+      "membri": [
+        "rds:chefi-ro",
+        "tvzone:chefiro",
+        "antena:chefi-ro"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/chefi-ro/",
+      "_tvzone_page": "https://www.tvzonehd.com/chefiro/",
+      "antena_page": "https://antena1.live/live-tv/chefi-ro/"
+    },
+    {
+      "nume": "Euronews România",
+      "membri": [
+        "rds:tv-euronews-romania",
+        "tvzone:euronews",
+        "antena:euronews-romania"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-euronews-romania/",
+      "_tvzone_page": "https://www.tvzonehd.com/euro-news/",
+      "antena_page": "https://antena1.live/live-tv/euronews-romania/"
+    },
+    {
+      "nume": "Las Fierbinți – episoade în rotație",
+      "membri": [
+        "rds:las-fierbinti",
+        "tvzone:lasfierbinti"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/las-fierbinti/",
+      "_tvzone_page": "https://www.tvzonehd.com/lasfierbinti/",
+      "antena_page": ""
+    },
+    {
+      "nume": "Nostalgia TV",
+      "membri": [
+        "rds:nostalgia-tv",
+        "tvzone:nostalgia",
+        "antena:nostalgia-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/nostalgia-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/nostalgia-tv/",
+      "antena_page": "https://antena1.live/live-tv/nostalgia-tv/"
+    },
+    {
+      "nume": "Orizont TV",
+      "membri": [
+        "rds:orizont-tv",
+        "tvzone:orizont",
+        "antena:orizont-tv"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/orizont-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/orizont/",
+      "antena_page": "https://antena1.live/live-tv/orizont-tv/"
+    },
+    {
+      "nume": "TV Paprika",
+      "membri": [
+        "rds:tv-paprika-tv",
+        "tvzone:paprika",
+        "antena:tv-paprika"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-paprika-tv/",
+      "_tvzone_page": "https://www.tvzonehd.com/paprika/",
+      "antena_page": "https://antena1.live/live-tv/tv-paprika/"
+    },
+    {
+      "nume": "Cinemax",
+      "membri": [
+        "rds:tv-cinemax-hd",
+        "tvzone:cinemax",
+        "antena:cinemax"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-cinemax-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/cinemax/",
+      "antena_page": "https://antena1.live/live-tv/cinemax/"
+    },
+    {
+      "nume": "HBO",
+      "membri": [
+        "rds:tv-hbo-hd",
+        "tvzone:hbo",
+        "antena:hbo"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-hbo-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/hbo/",
+      "antena_page": "https://antena1.live/live-tv/hbo/"
+    },
+    {
+      "nume": "Filme western – selecție tematică",
+      "membri": [
+        "rds:filme-western",
+        "tvzone:western"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/filme-western/",
+      "_tvzone_page": "https://www.tvzonehd.com/western/",
+      "antena_page": ""
+    },
+    {
+      "nume": "Bollywood Clasic",
+      "membri": [
+        "rds:tv-bollywood-clasic-hd",
+        "tvzone:bollywoodtv",
+        "antena:bollywood-clasic"
+      ],
+      "iptvorg_nume": "",
+      "stare": "manual",
+      "_rds_page": "https://rdslive.net/tv-bollywood-clasic-hd/",
+      "_tvzone_page": "https://www.tvzonehd.com/bollywood-tv/",
+      "antena_page": "https://antena1.live/live-tv/bollywood-clasic/"
+    }
+  ],
+  "fara_potrivire": {
+    "_explicatie": "canale care NU au primit pereche automata. Daca un rds si un tvzone de aici sunt acelasi post, muta-le intr-un grup nou cu stare 'manual'. Daca un canal exista doar la un furnizor, lasa-l aici (e normal).",
+    "rds": [
+      {
+        "id": "rds:tv-a7",
+        "nume": "a7 TV",
+        "categorie": "religioase",
+        "rdsPage": "https://rdslive.net/tv-a7/"
+      },
+      {
+        "id": "rds:tv-alfa-omega",
+        "nume": "Alfa Omega TV",
+        "categorie": "religioase",
+        "rdsPage": "https://rdslive.net/tv-alfa-omega/"
+      },
+      {
+        "id": "rds:tv-angelus-tv",
+        "nume": "Angelus TV",
+        "categorie": "religioase",
+        "rdsPage": "https://rdslive.net/tv-angelus-tv/"
+      },
+      {
+        "id": "rds:tv-atomic-academy-tv",
+        "nume": "Atomic Academy TV",
+        "categorie": "muzica",
+        "rdsPage": "https://rdslive.net/tv-atomic-academy-tv/"
+      },
+      {
+        "id": "rds:banat-tv",
+        "nume": "Banat TV",
+        "categorie": "regionale",
+        "rdsPage": "https://rdslive.net/banat-tv/"
+      },
+      {
+        "id": "rds:tv-bbc-world-news",
+        "nume": "BBC News",
+        "categorie": "stiri",
+        "rdsPage": "https://rdslive.net/tv-bbc-world-news/"
+      },
+      {
+        "id": "rds:tv-ca-tine",
+        "nume": "Ca Tine",
+        "categorie": "diverse",
+        "rdsPage": "https://rdslive.net/tv-ca-tine/"
+      },
+      {
+        "id": "rds:tv-cnn",
+        "nume": "CNN International",
+        "categorie": "stiri",
+        "rdsPage": "https://rdslive.net/tv-cnn/"
+      },
+      {
+        "id": "rds:comedy-play",
+        "nume": "Comedy Play",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/comedy-play/"
+      },
+      {
+        "id": "rds:desene-cu-bluey",
+        "nume": "Desene cu Bluey",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/desene-cu-bluey/"
+      },
+      {
+        "id": "rds:desene-cu-eroii-in-pijama",
+        "nume": "Desene cu Eroii in Pijama",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/desene-cu-eroii-in-pijama/"
+      },
+      {
+        "id": "rds:desene-cu-grizzy-lemmings",
+        "nume": "Desene cu Grizzy & Lemmings",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/desene-cu-grizzy-lemmings/"
+      },
+      {
+        "id": "rds:desene-cu-mickey",
+        "nume": "Desene cu Mickey",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/desene-cu-mickey/"
+      },
+      {
+        "id": "rds:desene-cu-patrula-catelusilor",
+        "nume": "Desene cu Patrula Catelusilor",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/desene-cu-patrula-catelusilor/"
+      },
+      {
+        "id": "rds:desene-cu-peppa-pig",
+        "nume": "Desene cu Peppa Pig",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/desene-cu-peppa-pig/"
+      },
+      {
+        "id": "rds:tv-deutsche-welle",
+        "nume": "Deutsche Welle",
+        "categorie": "stiri",
+        "rdsPage": "https://rdslive.net/tv-deutsche-welle/"
+      },
+      {
+        "id": "rds:tv-fashion-tv",
+        "nume": "Fashion TV",
+        "categorie": "diverse",
+        "rdsPage": "https://rdslive.net/tv-fashion-tv/"
+      },
+      {
+        "id": "rds:filme-bollywood",
+        "nume": "Filme Bollywood – selecție internă",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-bollywood/"
+      },
+      {
+        "id": "rds:filme-angelina-jolie",
+        "nume": "Filme cu Angelina Jolie – selecție tematică",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-angelina-jolie/"
+      },
+      {
+        "id": "rds:filme-brad-pitt",
+        "nume": "Filme cu Brad Pitt – rotație și selecție",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-brad-pitt/"
+      },
+      {
+        "id": "rds:filme-jason-statham",
+        "nume": "Filme cu Jason Statham – selecție",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-jason-statham/"
+      },
+      {
+        "id": "rds:filme-john-travolta",
+        "nume": "Filme cu John Travolta – titluri în rotație",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-john-travolta/"
+      },
+      {
+        "id": "rds:filme-stalone",
+        "nume": "Filme cu Sylvester Stallone – selecție",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-stalone/"
+      },
+      {
+        "id": "rds:filme-tom-cruise",
+        "nume": "Filme cu Tom Cruise",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-tom-cruise/"
+      },
+      {
+        "id": "rds:filme-actiune",
+        "nume": "Filme de acțiune",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-actiune/"
+      },
+      {
+        "id": "rds:filme-comedie",
+        "nume": "Filme de comedie",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-comedie/"
+      },
+      {
+        "id": "rds:filme-craciun",
+        "nume": "Filme de Crăciun",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-craciun/"
+      },
+      {
+        "id": "rds:filme-razboi",
+        "nume": "Filme de război",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-razboi/"
+      },
+      {
+        "id": "rds:filme-fantasy",
+        "nume": "Filme fantasy",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-fantasy/"
+      },
+      {
+        "id": "rds:filme-horror",
+        "nume": "Filme horror – selecție și rotație",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-horror/"
+      },
+      {
+        "id": "rds:filme-premiere",
+        "nume": "Filme noi",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-premiere/"
+      },
+      {
+        "id": "rds:filme-romanesti",
+        "nume": "Filme românești – selecție în rotație",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-romanesti/"
+      },
+      {
+        "id": "rds:filme-sci-fi",
+        "nume": "Filme SF – selecție în rotație",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-sci-fi/"
+      },
+      {
+        "id": "rds:filme-thriller",
+        "nume": "Filme thriller – selecție tematică",
+        "categorie": "filme",
+        "rdsPage": "https://rdslive.net/filme-thriller/"
+      },
+      {
+        "id": "rds:tv-food-network-hd",
+        "nume": "Food Network",
+        "categorie": "documentare",
+        "rdsPage": "https://rdslive.net/tv-food-network-hd/"
+      },
+      {
+        "id": "rds:tv-hd365",
+        "nume": "HD365",
+        "categorie": "diverse",
+        "rdsPage": "https://rdslive.net/tv-hd365/"
+      },
+      {
+        "id": "rds:hit-music-channel-2",
+        "nume": "Hit Music Channel",
+        "categorie": "muzica",
+        "rdsPage": "https://rdslive.net/hit-music-channel-2/"
+      },
+      {
+        "id": "rds:inedit-tv",
+        "nume": "Inedit TV",
+        "categorie": "muzica",
+        "rdsPage": "https://rdslive.net/inedit-tv/"
+      },
+      {
+        "id": "rds:kids-mania",
+        "nume": "Kids Mania",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/kids-mania/"
+      },
+      {
+        "id": "rds:light-channel",
+        "nume": "Light Channel",
+        "categorie": "religioase",
+        "rdsPage": "https://rdslive.net/light-channel/"
+      },
+      {
+        "id": "rds:m1",
+        "nume": "M1",
+        "categorie": "stiri",
+        "rdsPage": "https://rdslive.net/m1/"
+      },
+      {
+        "id": "rds:maria-tv",
+        "nume": "Maria TV",
+        "categorie": "religioase",
+        "rdsPage": "https://rdslive.net/maria-tv/"
+      },
+      {
+        "id": "rds:tv-mireasa-tv",
+        "nume": "Mireasa TV",
+        "categorie": "diverse",
+        "rdsPage": "https://rdslive.net/tv-mireasa-tv/"
+      },
+      {
+        "id": "rds:tv-mtv",
+        "nume": "MTV Global",
+        "categorie": "muzica",
+        "rdsPage": "https://rdslive.net/tv-mtv/"
+      },
+      {
+        "id": "rds:nobva-tv-brasov",
+        "nume": "Nova TV Brasov",
+        "categorie": "regionale",
+        "rdsPage": "https://rdslive.net/nobva-tv-brasov/"
+      },
+      {
+        "id": "rds:tv-party-mix",
+        "nume": "Party Mix",
+        "categorie": "muzica",
+        "rdsPage": "https://rdslive.net/tv-party-mix/"
+      },
+      {
+        "id": "rds:povesti-cu-masha",
+        "nume": "Povesti cu Masha",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/povesti-cu-masha/"
+      },
+      {
+        "id": "rds:tv-rai-1",
+        "nume": "Rai 1",
+        "categorie": "generaliste",
+        "rdsPage": "https://rdslive.net/tv-rai-1/"
+      },
+      {
+        "id": "rds:tv-rai-3",
+        "nume": "Rai 3",
+        "categorie": "generaliste",
+        "rdsPage": "https://rdslive.net/tv-rai-3/"
+      },
+      {
+        "id": "rds:rapsodia-2",
+        "nume": "Rapsodia TV",
+        "categorie": "muzica",
+        "rdsPage": "https://rdslive.net/rapsodia-2/"
+      },
+      {
+        "id": "rds:realitatea-md",
+        "nume": "Realitatea MD",
+        "categorie": "stiri",
+        "rdsPage": "https://rdslive.net/realitatea-md/"
+      },
+      {
+        "id": "rds:rtn-chicago",
+        "nume": "RTN Chicago",
+        "categorie": "religioase",
+        "rdsPage": "https://rdslive.net/rtn-chicago/"
+      },
+      {
+        "id": "rds:tele-7-music",
+        "nume": "Tele 7 Music",
+        "categorie": "muzica",
+        "rdsPage": "https://rdslive.net/tele-7-music/"
+      },
+      {
+        "id": "rds:tele-m-botosani",
+        "nume": "Tele M Botosani",
+        "categorie": "regionale",
+        "rdsPage": "https://rdslive.net/tele-m-botosani/"
+      },
+      {
+        "id": "rds:tele-moldova",
+        "nume": "Tele Moldova+",
+        "categorie": "diverse",
+        "rdsPage": "https://rdslive.net/tele-moldova/"
+      },
+      {
+        "id": "rds:tv-tralala",
+        "nume": "TraLaLa TV",
+        "categorie": "copii",
+        "rdsPage": "https://rdslive.net/tv-tralala/"
+      },
+      {
+        "id": "rds:tv-travel-mix",
+        "nume": "Travel Mix",
+        "categorie": "documentare",
+        "rdsPage": "https://rdslive.net/tv-travel-mix/"
+      },
+      {
+        "id": "rds:tv-as",
+        "nume": "TV AS",
+        "categorie": "muzica",
+        "rdsPage": "https://rdslive.net/tv-as/"
+      },
+      {
+        "id": "rds:tvr-cluj",
+        "nume": "TVR Cluj",
+        "categorie": "regionale",
+        "rdsPage": "https://rdslive.net/tvr-cluj/"
+      },
+      {
+        "id": "rds:tvr-craiova",
+        "nume": "TVR Craiova",
+        "categorie": "regionale",
+        "rdsPage": "https://rdslive.net/tvr-craiova/"
+      },
+      {
+        "id": "rds:tvr-iasi",
+        "nume": "TVR Iași",
+        "categorie": "regionale",
+        "rdsPage": "https://rdslive.net/tvr-iasi/"
+      },
+      {
+        "id": "rds:tvr-targu-mures",
+        "nume": "TVR Târgu Mureș",
+        "categorie": "regionale",
+        "rdsPage": "https://rdslive.net/tvr-targu-mures/"
+      },
+      {
+        "id": "rds:tvr-timisoara",
+        "nume": "TVR Timișoara",
+        "categorie": "regionale",
+        "rdsPage": "https://rdslive.net/tvr-timisoara/"
+      },
+      {
+        "id": "rds:tv-moldova-tv",
+        "nume": "Moldova TV",
+        "categorie": "diverse",
+        "rdsPage": "https://rdslive.net/tv-moldova-tv/"
+      }
+    ],
+    "tvzone": [
+      {
+        "id": "tvzone:asiatv",
+        "nume": "Asia Tv",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/asiatv/"
+      },
+      {
+        "id": "tvzone:antenasport",
+        "nume": "Antena Sport",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/antenasport/"
+      },
+      {
+        "id": "tvzone:filmboxstars",
+        "nume": "Filmbox Love & Crime",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/filmboxstars/"
+      },
+      {
+        "id": "tvzone:primatvmoldova",
+        "nume": "Prima TV Moldova",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/primatvmoldova/"
+      },
+      {
+        "id": "tvzone:prima4k",
+        "nume": "Prima4k",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/prima4k/"
+      },
+      {
+        "id": "tvzone:tralaladsn",
+        "nume": "Tralala desene animate",
+        "categorie": "copii",
+        "tvZonePage": "https://www.tvzonehd.com/tralaladsn/"
+      },
+      {
+        "id": "tvzone:filmix",
+        "nume": "Filmix",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/filmix/"
+      },
+      {
+        "id": "tvzone:tvrfolclorr",
+        "nume": "Tvr Folclor",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/tvrfolclorr/"
+      },
+      {
+        "id": "tvzone:raspodia",
+        "nume": "Raspodia",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/raspodia/"
+      },
+      {
+        "id": "tvzone:liratv",
+        "nume": "Lira Tv",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/liratv/"
+      },
+      {
+        "id": "tvzone:travelmixt",
+        "nume": "Travel Mixt",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/travelmixt/"
+      },
+      {
+        "id": "tvzone:medikatv",
+        "nume": "Medika TV",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/medikatv/"
+      },
+      {
+        "id": "tvzone:horatv",
+        "nume": "Hora TV",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/horatv/"
+      },
+      {
+        "id": "tvzone:mrbean",
+        "nume": "Mr. Bean",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/mrbean/"
+      },
+      {
+        "id": "tvzone:exploris",
+        "nume": "Exploris",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/exploris/"
+      },
+      {
+        "id": "tvzone:camerasmile",
+        "nume": "Camera Smile",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/camerasmile/"
+      },
+      {
+        "id": "tvzone:rotvvalencia",
+        "nume": "ROTV Valencia",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/rotvvalencia/"
+      },
+      {
+        "id": "tvzone:galaumorului",
+        "nume": "Gala Umorului",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/galaumorului/"
+      },
+      {
+        "id": "tvzone:impacttv",
+        "nume": "Impact TV",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/impacttv/"
+      },
+      {
+        "id": "tvzone:tequila",
+        "nume": "Tequila Muzic",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/tequila/"
+      },
+      {
+        "id": "tvzone:filmefantezie",
+        "nume": "Filme Fantezie",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/filmefantezie/"
+      },
+      {
+        "id": "tvzone:eurosport4k",
+        "nume": "Eurosport 4k",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/eurosport4k/"
+      },
+      {
+        "id": "tvzone:favorit2",
+        "nume": "Favorit Tv 2",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/favorit2/"
+      },
+      {
+        "id": "tvzone:commandotv",
+        "nume": "Commando TV",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/commandotv/"
+      },
+      {
+        "id": "tvzone:pinkfilm",
+        "nume": "Pink  Film",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/pinkfilm/"
+      },
+      {
+        "id": "tvzone:selection1",
+        "nume": "Selection1",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/selection1/"
+      },
+      {
+        "id": "tvzone:agrotvmd",
+        "nume": "Agro Tv Moldova",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/agrotvmd/"
+      },
+      {
+        "id": "tvzone:proofi24",
+        "nume": "Profi 24",
+        "categorie": "stiri",
+        "tvZonePage": "https://www.tvzonehd.com/proofi24/"
+      },
+      {
+        "id": "tvzone:busuioctv",
+        "nume": "Busioc TV",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/busuioctv/"
+      },
+      {
+        "id": "tvzone:noroctv",
+        "nume": "Noroc Tv",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/noroctv/"
+      },
+      {
+        "id": "tvzone:moldova1",
+        "nume": "Moldova 1",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/moldova1/"
+      },
+      {
+        "id": "tvzone:moldova2",
+        "nume": "Moldova 2",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/moldova2/"
+      },
+      {
+        "id": "tvzone:realitateamd",
+        "nume": "Realitatea Moldova",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/realitateamd/"
+      },
+      {
+        "id": "tvzone:barazatv",
+        "nume": "Baraza TV Greek Music",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/barazatv/"
+      },
+      {
+        "id": "tvzone:zoom",
+        "nume": "Zoom Tv",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/zoom/"
+      },
+      {
+        "id": "tvzone:moozdance",
+        "nume": "Mooz Dance",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/moozdance/"
+      },
+      {
+        "id": "tvzone:rocktv",
+        "nume": "Rock tv",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/rocktv/"
+      },
+      {
+        "id": "tvzone:bollywoodfilm",
+        "nume": "Bollywood FILM",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/bollywoodfilm/"
+      },
+      {
+        "id": "tvzone:docubox",
+        "nume": "DocuBox",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/docubox/"
+      },
+      {
+        "id": "tvzone:clasiccartoons",
+        "nume": "Classic Cartoons",
+        "categorie": "copii",
+        "tvZonePage": "https://www.tvzonehd.com/clasiccartoons/"
+      },
+      {
+        "id": "tvzone:ppv4",
+        "nume": "PPV 4",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/ppv4/"
+      },
+      {
+        "id": "tvzone:digi4k",
+        "nume": "Digi 4k",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/digi4k/"
+      },
+      {
+        "id": "tvzone:wesportmd",
+        "nume": "We Sport MD",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/wesportmd/"
+      },
+      {
+        "id": "tvzone:insula",
+        "nume": "Insula Iubirii",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/insula/"
+      },
+      {
+        "id": "tvzone:canalsud",
+        "nume": "Canal Sud",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/canalsud/"
+      },
+      {
+        "id": "tvzone:moozro",
+        "nume": "Mooz Ro",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/moozro/"
+      },
+      {
+        "id": "tvzone:moozhits",
+        "nume": "Mooz Hits",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/moozhits/"
+      },
+      {
+        "id": "tvzone:moozlove",
+        "nume": "Mooz Love",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/moozlove/"
+      },
+      {
+        "id": "tvzone:moozretro",
+        "nume": "moozretro",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/moozretro/"
+      },
+      {
+        "id": "tvzone:cinethronix",
+        "nume": "Cinethronix",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/cinethronix/"
+      },
+      {
+        "id": "tvzone:filmboxfamily",
+        "nume": "FilmBox Comedy",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/filmboxfamily/"
+      },
+      {
+        "id": "tvzone:protvinternational",
+        "nume": "Pro Tv International",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/protv-international/"
+      },
+      {
+        "id": "tvzone:primaworld",
+        "nume": "Prima World",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/primaworld/"
+      },
+      {
+        "id": "tvzone:mtv",
+        "nume": "MTV Europe",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/mtv-80/"
+      },
+      {
+        "id": "tvzone:animalplanet",
+        "nume": "Animal Planet",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/animal-planet/"
+      },
+      {
+        "id": "tvzone:tvrinternational",
+        "nume": "TVR International",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/tvr-international/"
+      },
+      {
+        "id": "tvzone:antenaint",
+        "nume": "Antena International",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/antena-international/"
+      },
+      {
+        "id": "tvzone:dizi",
+        "nume": "Dizi",
+        "categorie": "generaliste",
+        "tvZonePage": "https://www.tvzonehd.com/dizi/"
+      },
+      {
+        "id": "tvzone:primasport4",
+        "nume": "Prima Sport 4",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/prima-sport-4/"
+      },
+      {
+        "id": "tvzone:primasport5",
+        "nume": "Prima Sport 5",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/prima-sport-5/"
+      },
+      {
+        "id": "tvzone:ppv1",
+        "nume": "PPV 1",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/ppv-1/"
+      },
+      {
+        "id": "tvzone:ppv2",
+        "nume": "PPV 2",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/ppv-2/"
+      },
+      {
+        "id": "tvzone:ppv3",
+        "nume": "PPV 3",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/ppv-3/"
+      },
+      {
+        "id": "tvzone:realitatasportiva",
+        "nume": "Realitatea Sportiva",
+        "categorie": "sport",
+        "tvZonePage": "https://www.tvzonehd.com/realitatea-sportiva/"
+      },
+      {
+        "id": "tvzone:rofilme",
+        "nume": "Rofilme",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/rofilme/"
+      },
+      {
+        "id": "tvzone:filmbox",
+        "nume": "FilmBox One",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/film-box/"
+      },
+      {
+        "id": "tvzone:filmboxplus",
+        "nume": "FilmBox Emotion",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/film-box-plus/"
+      },
+      {
+        "id": "tvzone:filmboxpremium",
+        "nume": "FilmBox Hits",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/film-box-premium/"
+      },
+      {
+        "id": "tvzone:crimeinvestigation",
+        "nume": "Crime & Investigation",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/crime-investigation/"
+      },
+      {
+        "id": "tvzone:idinvestigation",
+        "nume": "ID Investigation Discovery",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/id-investigation/"
+      },
+      {
+        "id": "tvzone:descoperaacum",
+        "nume": "Descopera Acum",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/descopera/"
+      },
+      {
+        "id": "tvzone:lovenature",
+        "nume": "Love Nature",
+        "categorie": "documentare",
+        "tvZonePage": "https://www.tvzonehd.com/lovenature/"
+      },
+      {
+        "id": "tvzone:realitatastar",
+        "nume": "Realitatea Star",
+        "categorie": "stiri",
+        "tvZonePage": "https://www.tvzonehd.com/realitatea-star/"
+      },
+      {
+        "id": "tvzone:zutv",
+        "nume": "Zu TV",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/zu-tv/"
+      },
+      {
+        "id": "tvzone:boomtv",
+        "nume": "Boom TV",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/boomtv/"
+      },
+      {
+        "id": "tvzone:partimix",
+        "nume": "Parti Mix",
+        "categorie": "muzica",
+        "tvZonePage": "https://www.tvzonehd.com/parti-mix/"
+      },
+      {
+        "id": "tvzone:tralala",
+        "nume": "TraLaLa",
+        "categorie": "copii",
+        "tvZonePage": "https://www.tvzonehd.com/tralala/"
+      },
+      {
+        "id": "tvzone:tomandjerry",
+        "nume": "Tom and Jerry",
+        "categorie": "copii",
+        "tvZonePage": "https://www.tvzonehd.com/tom/"
+      },
+      {
+        "id": "tvzone:angeliustv",
+        "nume": "Angelius TV",
+        "categorie": "religioase",
+        "tvZonePage": "https://www.tvzonehd.com/angelus-tv/"
+      },
+      {
+        "id": "tvzone:cinemaratonmoldova",
+        "nume": "Cinemaraton Moldova",
+        "categorie": "filme",
+        "tvZonePage": "https://www.tvzonehd.com/cinemaratonmoldova/"
+      }
+    ]
+  },
+  "statistici": {
+    "rds_total": 184,
+    "tvzone_total": 200,
+    "grupuri_auto": 104,
+    "grupuri_ambigue": 0,
+    "rds_fara_potrivire": 64,
+    "tvzone_fara_potrivire": 80,
+    "grupuri_cu_antena": 117
+  }
+}
