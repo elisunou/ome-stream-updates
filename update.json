@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-11-28T23:40:24Z",
+  "publishedAt": "2026-12-20T11:06:27Z",
   "managedAddons": [
     {
       "id": "com.linvo.cinemeta",
@@ -1222,35 +1222,33 @@
     }
   ],
   "phone": {
-    "versionCode": 173,
-    "versionName": "1.5.118",
-    "title": "TV Live: Surse și Program",
+    "versionCode": 200,
+    "versionName": "1.5.143",
+    "title": "OME Stream 1.5.143 · SeedFile",
     "apks": {
-      "arm64-v8a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.118/Ome-Stream-Mobile-v1.5.118-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.118/Ome-Stream-Mobile-v1.5.118-armeabi-v7a.apk",
-      "x86": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.118/Ome-Stream-Mobile-v1.5.118-x86.apk",
-      "x86_64": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.118/Ome-Stream-Mobile-v1.5.118-x86_64.apk"
+      "arm64-v8a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.143/Ome-Stream-v1.5.143-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.143/Ome-Stream-v1.5.143-armeabi-v7a.apk"
     },
     "required": false,
     "changes": [
-      "Panou compact în dreapta, cu taburile Surse și Program.",
-      "Emisiunea curentă, bara roșie de progres și ce urmează, când postul are date EPG.",
-      "Proporțiile imaginii sunt păstrate, fără Fit / Umple în Live TV."
+      "SeedFile pentru filme și seriale, doar FreeLeech, cu reverificare înainte de redare.",
+      "Conectare cu utilizator și parolă pe SeedFile. Filtre pentru subtitrare și dublaj în română.",
+      "Interfață automată pentru telefon și TV. OME TV Live rămâne separat."
     ]
   },
   "tv": {
-    "versionCode": 174,
-    "versionName": "1.5.119",
-    "title": "OME Stream TV 1.5.119",
+    "versionCode": 200,
+    "versionName": "1.5.143",
+    "title": "OME Stream 1.5.143 · SeedFile",
     "apks": {
-      "arm64-v8a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.119/Ome-Stream-TV-v1.5.119-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.119/Ome-Stream-TV-v1.5.119-armeabi-v7a.apk",
-      "x86": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.119/Ome-Stream-TV-v1.5.119-x86.apk",
-      "x86_64": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.119/Ome-Stream-TV-v1.5.119-x86_64.apk"
+      "arm64-v8a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.143/Ome-Stream-TV-v1.5.143-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.143/Ome-Stream-TV-v1.5.143-armeabi-v7a.apk"
     },
     "required": false,
     "changes": [
-      "Surse unificate în meniul TV Live."
+      "SeedFile pentru filme și seriale, doar FreeLeech, cu reverificare înainte de redare.",
+      "Conectare cu utilizator și parolă pe SeedFile. Filtre pentru subtitrare și dublaj în română.",
+      "Interfață automată pentru telefon și TV. OME TV Live rămâne separat."
     ]
   }
 }
