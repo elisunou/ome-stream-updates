@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-20T11:06:27Z",
+  "publishedAt": "2026-12-23T16:04:09Z",
   "managedAddons": [
     {
       "id": "com.linvo.cinemeta",
@@ -1222,18 +1222,18 @@
     }
   ],
   "phone": {
-    "versionCode": 200,
-    "versionName": "1.5.143",
-    "title": "OME Stream 1.5.143 · SeedFile",
+    "versionCode": 216,
+    "versionName": "1.5.159",
+    "title": "OME Stream 1.5.159 · TV și mobil",
     "apks": {
-      "arm64-v8a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.143/Ome-Stream-v1.5.143-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.143/Ome-Stream-v1.5.143-armeabi-v7a.apk"
+      "arm64-v8a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.159/OME-Stream-1.5.159-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/elisunou/ome-stream-updates/releases/download/v1.5.159/OME-Stream-1.5.159-armeabi-v7a.apk"
     },
     "required": false,
     "changes": [
-      "SeedFile pentru filme și seriale, doar FreeLeech, cu reverificare înainte de redare.",
-      "Conectare cu utilizator și parolă pe SeedFile. Filtre pentru subtitrare și dublaj în română.",
-      "Interfață automată pentru telefon și TV. OME TV Live rămâne separat."
+      "Detectare automată TV și mobil în fiecare APK, cu navigare prin telecomandă și revenire la selecția anterioară.",
+      "Tema Celestial revine la aspectul din 1.5.118 pentru filme, seriale, episoade și surse.",
+      "SeedFile afișează lansările Freeleech recente, cu filtre separate pentru filme și seriale și pauză la limitarea cererilor."
     ]
   },
   "tv": {
